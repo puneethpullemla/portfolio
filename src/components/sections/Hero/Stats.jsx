@@ -4,7 +4,7 @@ const stats = [
 
   {
 
-    number:"5+",
+    number:"6+",
 
     label:"Projects"
 
@@ -12,7 +12,7 @@ const stats = [
 
   {
 
-    number:"4",
+    number:"5+",
 
     label:"Live AI Apps"
 
@@ -40,7 +40,7 @@ function Stats(){
 
       transition={{ delay:.8 }}
 
-      className="grid grid-cols-3 gap-6 mt-16"
+      className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mt-12"
 
     >
 
@@ -52,11 +52,11 @@ function Stats(){
 
             key={item.label}
 
-            className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-6"
+            className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl p-5 sm:p-6"
 
           >
 
-            <h2 className="text-3xl font-bold text-purple-400">
+            <h2 className="text-2xl sm:text-3xl font-bold text-purple-400">
 
               {item.number}
 
